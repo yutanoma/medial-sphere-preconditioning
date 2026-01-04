@@ -52,6 +52,10 @@ For either case, please press the space bar to run the geometric flow.
 ./bin/knot_untangling ../models/ochiai1/scene.txt
 ```
 
-### Contact
+## Contact
 
 If any issues or questions, please contact yutanoma@dgp.toronto.edu .
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 as it is using CGAL.

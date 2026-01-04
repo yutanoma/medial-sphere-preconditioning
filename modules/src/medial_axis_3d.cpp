@@ -1,3 +1,7 @@
+// Copyright (c) 2025 Yuta Noma
+// This file is licensed under the GNU General Public License v3.0 or later.
+// See the LICENSE file for details.
+
 #include "modules/medial_axis_3d.h"
 
 #include <modules/knn-cpp/knncpp.h>
