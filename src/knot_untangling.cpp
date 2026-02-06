@@ -25,6 +25,8 @@
 #include "polyscope/surface_mesh.h"
 
 #include <iostream>
+#include <chrono>
+#include <filesystem>
 
 #include <igl/triangle/triangulate.h>
 
